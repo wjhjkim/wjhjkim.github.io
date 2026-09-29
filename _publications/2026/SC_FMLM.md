@@ -7,7 +7,7 @@ pub:            "COLM NonAR-LM Workshop"
 # underpub:       "Preprint."
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
-# pub_last:       ' <span class="badge badge-pill badge-publication badge-success">Spotlight</span>'
+pub_last:       ' <span class="text-danger">Oral</span>'
 pub_date:       "2026"
 semantic_scholar_id: dd2ab50139b137a3ba0624afd32e209bf043949f # use this to retrieve citation count
 abstract: >-
