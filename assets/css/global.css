@@ -90,7 +90,15 @@ div.lazy {
     font-size: 100%;
 }
 
+.citation-link {
+    color: inherit;
+}
+
+.citation-link:hover {
+    color: #007bff;
+    text-decoration: none;
+}
+
 .email-text {
     font-family: Source Code Pro, monospace;
 }
-

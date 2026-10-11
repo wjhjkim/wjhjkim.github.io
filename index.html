@@ -16,11 +16,6 @@ navbar_title: Home
 
         {% include widgets/profile_card_bio_only.html %}
 
-
-        {% if site.data.display.homepage.show_experience %}
-            {% include widgets/experience_card.html %}
-        {% endif %}
-
         {% if site.data.display.homepage.show_news %}
         {% assign count_news = site.news | size %}
         {% if count_news > 0 %}
@@ -33,8 +28,13 @@ navbar_title: Home
         {%
         include widgets/publication_card.html
         publications=pubs
-        title='<i class="fas fa-star"></i> Publications'
+        title='Publications'
         %}
         {% endif %}
+
+        {% if site.data.display.homepage.show_experience %}
+            {% include widgets/experience_card.html %}
+        {% endif %}
+
     </div>
 </div>
