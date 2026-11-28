@@ -28,8 +28,16 @@
                 <a target="_blank" rel="noopener noreferrer" href="{{ link[1] }}">[{{ link[0] }}]</a>
                 {% endif %}
                 {% endfor %}
+                {% if include.show_abstract_toggle %}
+                <a href="#{{ publication_anchor }}-abstract-desktop" data-toggle="collapse" aria-expanded="false" aria-controls="{{ publication_anchor }}-abstract-desktop">[Abstract]</a>
+                {% endif %}
                 <span class="ml-1 text-nowrap" data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span>
             </p>
+            {% if include.show_abstract_toggle %}
+            <div class="collapse publication-abstract" id="{{ publication_anchor }}-abstract-desktop">
+                <p class="mb-0 small text-muted">{{ item.abstract }}</p>
+            </div>
+            {% endif %}
 
         </div>
     </div>
@@ -55,8 +63,16 @@
                     <a target="_blank" rel="noopener noreferrer" href="{{ link[1] }}">[{{ link[0] }}]</a>
                     {% endif %}
                     {% endfor %}
+                    {% if include.show_abstract_toggle %}
+                    <a href="#{{ publication_anchor }}-abstract-mobile" data-toggle="collapse" aria-expanded="false" aria-controls="{{ publication_anchor }}-abstract-mobile">[Abstract]</a>
+                    {% endif %}
                     <span class="ml-1 text-nowrap" data-semantic-scholar-id="{{ item.semantic_scholar_id }}"></span>
                 </p>
+                {% if include.show_abstract_toggle %}
+                <div class="collapse publication-abstract" id="{{ publication_anchor }}-abstract-mobile">
+                    <p class="mb-0 small text-muted">{{ item.abstract }}</p>
+                </div>
+                {% endif %}
             </div>
         </div>
     </div>
