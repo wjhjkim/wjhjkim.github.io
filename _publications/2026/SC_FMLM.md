@@ -3,11 +3,11 @@ title:          "Self-conditioned Flow Map Language Models via Fixed-point Flows
 anchor:         sc-fmlm
 date:           2026-07-01 00:01:00 +0900
 selected:       true
-pub:            "COLM 2026, NonAR-LM Workshop"
+pub:            "ICLR 2027 / COLM 2026 NonAR-LM <span class='text-danger'>Oral</span>"
 # underpub:       "Preprint."
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
-pub_last:       ' <span class="text-danger">Oral</span>'
+# pub_last:       ''
 pub_date:       ""
 semantic_scholar_id: dd2ab50139b137a3ba0624afd32e209bf043949f # use this to retrieve citation count
 abstract: >-

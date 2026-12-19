@@ -3,8 +3,8 @@ title:          "Asynchronous Flow Map Language Models"
 anchor:         aFMLM
 date:           2026-10-30 00:01:00 +0900
 selected:       true
-# pub:            ""
-underpub:       "Preprint."
+pub:            "ICLR 2027"
+# underpub:       "Preprint."
 # pub_pre:        "Submitted to "
 # pub_post:       'Under review.'
 # pub_last:       ' <span class="text-danger">Oral</span>'
